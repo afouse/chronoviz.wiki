@@ -16,3 +16,14 @@
 * [Timelines](https://github.com/afouse/chronoviz/wiki/Timelines)
 * [Annotations Table](https://github.com/afouse/chronoviz/wiki/Annotations-Table)
 * Maps and Spatial Data
+
+## Digital Pen and Paper
+* Digital Pen Setup
+* Paper Documents
+* Importing Livescribe Sessions
+* Using Paper-Digital Notes
+* Using an Anoto Bluetooth Pen
+
+## Plugins
+* Python Plugin API
+* Cocoa Plugin API
