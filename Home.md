@@ -3,9 +3,9 @@
 # Documentation
 ## Basics
 * [Requirements & Installation](https://github.com/afouse/chronoviz/wiki/Requirements-and-Installation)
-* Getting Started
-* Moving in Time
-* Annotations
+* [Getting Started](https://github.com/afouse/chronoviz/wiki/Getting-Started)
+* [Temporal Navigation](https://github.com/afouse/chronoviz/wiki/Temporal-Navigation)
+* [Annotations](https://github.com/afouse/chronoviz/wiki/Annotations)
 
 ## Data
 * Importing Data
