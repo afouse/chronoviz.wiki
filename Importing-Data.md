@@ -42,7 +42,7 @@
 
 <h3><a name="data-other"></a>Other Data Types</h3>
 
-<p>ChronoViz also supports several other types of data, which will be described in more detail in a future version of this document:</p>
+<p>ChronoViz also supports several other types of data:</p>
 
 <ul>
 <li>Image Sequences, displayed in the same manner as a movie.</li>
@@ -51,10 +51,9 @@
 
 <p>These types of data can be imported from the following data types:</p>
 
-<ul>
-<li>Microsoft SenseCam logs</li>
-<li>Digital Pen data from the UCSD Ethnographer++ system. Please see the <a href="penInstructionsWeb.html">ChronoViz Digital Pen and Paper Integration Guide</a> for more information.</li>
-</ul>
+
+* Microsoft SenseCam logs
+* Digital Pen data from the UCSD Ethnographer++ system. Please see the [ChronoViz Digital Pen and Paper Guide](https://github.com/afouse/chronoviz/wiki/Digital-Pen-and-Paper) for more information.
 
 <h2><a name="media"></a>Importing and Aligning Additional Video or Sounds Files</h2>
 
