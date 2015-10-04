@@ -2,7 +2,7 @@
 
 # Documentation
 ## Basics
-* Requirements & Installation
+* [Requirements & Installation](https://github.com/afouse/chronoviz/wiki/Requirements-and-Installation)
 * Getting Started
 * Moving in Time
 * Annotations
