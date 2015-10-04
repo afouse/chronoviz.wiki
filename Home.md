@@ -15,4 +15,4 @@
 * [Videos](https://github.com/afouse/chronoviz/wiki/Videos)
 * [Timelines](https://github.com/afouse/chronoviz/wiki/Timelines)
 * [Annotations Table](https://github.com/afouse/chronoviz/wiki/Annotations-Table)
-* [Maps and Spatial Data](https://github.com/afouse/chronoviz/wiki/Maps-and-Spatial-Data)
+* Maps and Spatial Data
