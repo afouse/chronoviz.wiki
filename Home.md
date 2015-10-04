@@ -8,11 +8,11 @@
 * [Annotations](https://github.com/afouse/chronoviz/wiki/Annotations)
 
 ## Data
-* Importing Data
-* Exporting Data
+* [Importing Data](https://github.com/afouse/chronoviz/wiki/Importing-Data)
+* [Exporting Data](https://github.com/afouse/chronoviz/wiki/Exporting-Data)
 
 ## Views
-* Videos
-* Timelines
-* Annotations Table
-* Maps and Spatial Data
+* [Videos](https://github.com/afouse/chronoviz/wiki/Videos)
+* [Timelines](https://github.com/afouse/chronoviz/wiki/Timelines)
+* [Annotations Table](https://github.com/afouse/chronoviz/wiki/Annotations-Table)
+* [Maps and Spatial Data](https://github.com/afouse/chronoviz/wiki/Maps-and-Spatial-Data)
