@@ -6,9 +6,11 @@
 * Getting Started
 * Moving in Time
 * Annotations
+
 ## Data
 * Importing Data
 * Exporting Data
+
 ## Views
 * Videos
 * Timelines
