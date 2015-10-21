@@ -1,6 +1,9 @@
 ## ChronoViz URL API
 
-ChronoViz supports a `chronoviz://time?` URL scheme for accepting commands from other applications.
+ChronoViz supports a `chronoviz://` URL scheme for accepting commands from other applications.
+
+### chronoviz://time
+All of the parameters are optional. If you omit the `file` parameter, it will control the currently opened document.
 
 <table>
 <tr><th>Parameter</th><th>Value</th><th>Description</th></tr>
