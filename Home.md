@@ -24,6 +24,7 @@
 * Using Paper-Digital Notes
 * Using an Anoto Bluetooth Pen
 
-## Plugins
+## Developer
+* [URL API](https://github.com/afouse/chronoviz/wiki/URL-API)
 * Python Plugin API
 * Cocoa Plugin API
