@@ -1,6 +1,6 @@
 ## ChronoViz URL API
 
-ChronoViz supports a `chronoviz://` URL scheme for accepting commands from other applications.
+ChronoViz supports a `chronoviz://time?` URL scheme for accepting commands from other applications.
 
 <table>
 <tr><th>Parameter</th><th>Value</th><th>Description</th></tr>
@@ -10,6 +10,7 @@ ChronoViz supports a `chronoviz://` URL scheme for accepting commands from other
 <tr><td>rate</td><td><em>float</em></td><td>Set the current playback rate</td></tr>
 </table>
 
-
-
 ## Examples
+
+`chronoviz://time?file=/Users/afouse/Data/AttentionMap.annotation&seconds=1475.40
+`
