@@ -1,6 +1,6 @@
 ## ChronoViz URL API
 
-ChronoViz supports a `chronoviz://` URL scheme for accepting commands from other applications.
+ChronoViz supports a `chronoviz://` URL scheme for accepting commands from other applications. These urls should work anywhere you can click on a URL in the system, such as in a text document or email.
 
 ### chronoviz://time
 All of the parameters are optional. If you omit the `file` parameter, it will control the currently opened document.
@@ -16,4 +16,3 @@ All of the parameters are optional. If you omit the `file` parameter, it will co
 ## Examples
 
 `chronoviz://time?file=/Users/afouse/Data/AttentionMap.annotation&seconds=1475.40
-`
